@@ -30,12 +30,6 @@ Currently, I am a visiting researcher in the **Autonomous Learning Group at the 
 * **Contribution:** Conditions latent diffusion on quaternion wavelet embeddings injected at different denoising stages. Improved PSNR on DRealSR from 27.87 to 29.69 over the strongest diffusion baseline.
 * **Paper:** [arXiv:2505.00334](https://arxiv.org/abs/2505.00334) · **Code:** [ResQu](https://github.com/Fascetta/ResQu)
 
-#### **Motion Unlearning for Safer Diffusion-Based Generation**
-* **Status:** *Academic Project*
-* **Focus:** AI safety & machine unlearning.
-* **Contribution:** Adapted three unlearning methods (ESD, LoRA, UCE) to a text-conditioned 3D motion diffusion model (SALAD), evaluating targeted forgetting of restricted concepts against preservation of unrelated motions.
-* **Code:** [Motion-Unlearning-Evaluation](https://github.com/Fascetta/Motion-Unlearning-Evaluation)
-
 #### **Calibrating Neural Networks via Radius Regularization**
 * **Status:** *B.Sc. Thesis*
 * **Focus:** Reliability, geometric deep learning & confidence calibration.
