@@ -12,16 +12,17 @@ Currently, I am a visiting researcher in the **Autonomous Learning Group at the 
 
 ### 🔬 Research Highlights
 
+#### **SPELL: Long-Horizon Compositional Manipulation via Meta-Network Dynamic Adaptation**
+* **Status:** *Preprint*
+* **Focus:** Long-horizon manipulation & skill composition.
+* **Contribution:** Generates skill-level adapters and switches between them during execution, adapting to unseen task compositions without target-task action labels. Doubled held-out LIBERO-10 success (0.25 → 0.50), reached 4.58 on CALVIN ABC→D, and improved real-Franka success from 0.31 to 0.56.
+* **Paper:** [arXiv:2611.37211](https://arxiv.org/abs/2611.37211) · **Project page:** [fascetta.github.io/SPELL](https://fascetta.github.io/SPELL/)
+
 #### **WIZARD: Robotic Policy Adaptation via Weight-Space Meta-Learning**
 * **Status:** *CoRL 2026 Workshop · poster at ICVSS 2026*
 * **Focus:** Weight-space meta-learning & embodied AI.
 * **Contribution:** A meta-network that generates task-specific LoRA adapters for a frozen VLA policy from a language instruction and one unlabeled demonstration, with no test-time optimization. Raised held-out LIBERO-Spatial success from 19% (fine-tuned π0.5) to 40%, and from 17% to 37% on a real Franka Emika Panda.
 * **Paper:** [arXiv:2606.07217](https://arxiv.org/abs/2606.07217) · **Project page:** [fascetta.github.io/WIZARD](https://fascetta.github.io/WIZARD/)
-
-#### **SPELL: Long-Horizon Compositional Manipulation via Meta-Network Dynamic Adaptation**
-* **Status:** *Preprint*
-* **Focus:** Long-horizon manipulation & skill composition.
-* **Contribution:** Generates skill-level adapters and switches between them during execution, adapting to unseen task compositions without target-task action labels. Doubled held-out LIBERO-10 success (0.25 → 0.50), reached 4.58 on CALVIN ABC→D, and improved real-Franka success from 0.31 to 0.56.
 
 #### **ResQu: Quaternion Wavelet-Conditioned Diffusion for Image Super-Resolution**
 * **Status:** *IJCNN 2025 (Oral Presentation)*
