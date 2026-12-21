@@ -2,7 +2,9 @@
 
 **Visiting Researcher @ University of Tübingen | R&D Scientist @ ItalAI | M.Sc. Computer Science @ Sapienza University of Rome**
 
-I work on robot learning and vision-language-action (VLA) models, with a focus on how robot policies can adapt to new tasks and recombine skills they have already learned, without retraining from scratch.
+> 🎓 **I'm looking for PhD positions** in adaptive agents, weight-space learning and robot policies. [Get in touch](https://fascetta.github.io/#contact).
+
+I work on robot learning and vision-language-action (VLA) models, with a focus on how robot policies can adapt to new tasks and recombine skills they have already learned, without retraining from scratch. More broadly, I study how trained models can keep adapting after deployment by writing changes straight into their weights: generating adapters, merging skills into one policy, and editing frozen networks.
 
 Currently, I am a visiting researcher in the **Autonomous Learning Group at the University of Tübingen**, doing my M.Sc. thesis on reinforcement learning for humanoid control with Georg Martius and Fabio Galasso (Erasmus+). I am also an R&D Scientist at **ItalAI**, working with **PINlab** at Sapienza on weight-space adaptation for VLA policies.
 
@@ -92,7 +94,7 @@ Currently, I am a visiting researcher in the **Autonomous Learning Group at the 
 ---
 
 ### 📫 Let's Connect
-I am open to collaborations in robot learning and embodied AI, and to PhD opportunities.
+I am **looking for PhD positions** and open to collaborations in robot learning and embodied AI.
 
 * **Website:** [fascetta.github.io](https://fascetta.github.io)
 * **LinkedIn:** [linkedin.com/in/christianbianchiit](https://www.linkedin.com/in/christianbianchiit/)
